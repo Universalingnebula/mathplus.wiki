@@ -3,9 +3,9 @@
 **Math+** is a universal, user-friendly math library for C (C99+), created ~just for fun~ for needs of coders.
 It provides functions for basic and advanced math, works with int, float, double, and supports multilingual help.
 
----
 Документация на русском: [Documentation (RUS)](https://github.com/Universalingnebula/mathplus/wiki/Documentation-(RUS))
 
+---
 ## Quick Start
 
 1. Download `math+.h` and `math+.c` into your project.
