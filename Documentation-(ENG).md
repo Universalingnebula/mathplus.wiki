@@ -4,6 +4,7 @@
 It provides functions for basic and advanced math, works with int, float, double, and supports multilingual help.
 
 ---
+Документация на русском: [Documentation (RUS)](https://github.com/Universalingnebula/mathplus/wiki/Documentation-(RUS))
 
 ## Quick Start
 
