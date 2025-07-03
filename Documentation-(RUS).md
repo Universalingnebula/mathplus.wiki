@@ -3,6 +3,8 @@
 **Math+** — универсальная и удобная математическая библиотека для C (C99+), созданная ~просто по приколу~ для удобства программистов.  
 Содержит функции для базовой и расширенной математики, работает с int, float, double, поддерживает многоязычную справку.
 
+Documentation in English: [Documentation (ENG)](https://github.com/Universalingnebula/mathplus/wiki/Documentation-(ENG))
+
 ---
 
 ## Быстрый старт
